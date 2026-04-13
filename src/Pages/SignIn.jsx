@@ -18,7 +18,7 @@ const SignIn = () => {
                 email,
                 lastSignInTime : result.user?.metadata?.lastSignInTime
             }
-            fetch('http://localhost:3000/users', {
+            fetch('https://coffee-store-bd-server.onrender.com/users', {
                 method: 'PATCH',
                 headers: {
                     'content-type' : 'application/json'

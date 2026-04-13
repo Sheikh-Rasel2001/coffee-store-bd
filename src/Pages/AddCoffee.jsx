@@ -11,7 +11,7 @@ const AddCoffee = () => {
         console.log(newCoffee);
 
         //    send coffee data to server
-        fetch('http://localhost:3000/coffees', {
+        fetch('https://coffee-store-bd-server.onrender.com/coffees', {
             method: 'POST',
             headers: {
                 'content-type': 'application/json'

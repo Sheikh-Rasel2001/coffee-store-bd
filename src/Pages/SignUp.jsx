@@ -32,7 +32,7 @@ const SignUp = () => {
                     photoURL: restFormData.photo
                 })
                     .then(() => {
-                        fetch('http://localhost:3000/users', {
+                        fetch('https://coffee-store-bd-server.onrender.com/users', {
                             method: 'POST',
                             headers: {
                                 'content-type': 'application/json'

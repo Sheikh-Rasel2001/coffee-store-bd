@@ -11,7 +11,7 @@ const UpdateCoffee = () => {
         const updatedCoffee = Object.fromEntries(formData.entries());
 
         // send for update coffee
-        fetch(`http://localhost:3000/coffees/${_id}`, {
+        fetch(`https://coffee-store-bd-server.onrender.com/coffees/${_id}`, {
             method: 'PUT',
             headers: {
                 'content-type': 'application/json'

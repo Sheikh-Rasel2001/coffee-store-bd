@@ -21,7 +21,7 @@ const CoffeeCard = ({ coffee, coffees, setCoffees }) => {
             if (result.isConfirmed)
 
                 // start delete from server
-                fetch(`http://localhost:3000/coffees/${_id}`, {
+                fetch(`https://coffee-store-bd-server.onrender.com/coffees/${_id}`, {
                     method: 'DELETE'
                 })
                     .then(res => res.json())
