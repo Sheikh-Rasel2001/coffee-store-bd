@@ -8,6 +8,8 @@ import AuthLayout from "../Authentication/AuthLayout";
 import SignUp from "../Pages/SignUp";
 import Users from "../Pages/Users";
 import SignIn from "../Pages/SignIn";
+import UserDetails from "../Pages/UserDetails";
+import UpdateUser from "../Pages/UpdateUser";
 
 const router = createBrowserRouter([
     {
@@ -37,6 +39,16 @@ const router = createBrowserRouter([
                 path: '/users',
                 loader: () => fetch('https://coffee-store-bd-server.onrender.com/users'),
                 element: <Users></Users>
+            },
+            {
+                path: '/userDetails/:id',
+                loader: ({params}) => fetch(`https://coffee-store-bd-server.onrender.com/users/${params.id}`),
+                element: <UserDetails></UserDetails>
+            },
+            {
+                path: '/updateUser/:id',
+                loader: ({params}) => fetch(`https://coffee-store-bd-server.onrender.com/users/${params.id}`),
+                element: <UpdateUser></UpdateUser>
             }
         ]
     }, // main layout end

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { FaRegEdit, FaRegEye } from 'react-icons/fa';
 import { RiDeleteBin6Line } from 'react-icons/ri';
-import { useLoaderData } from 'react-router';
+import { Link, useLoaderData } from 'react-router';
 import Swal from 'sweetalert2';
 
 const Users = () => {
@@ -75,8 +75,12 @@ const Users = () => {
                                 <td>{user.address}</td>
                                 <td>{user.phone}</td>
                                 <th className='flex gap-1 items-center'>
-                                    <button className="btn btn-ghost btn-sm"><FaRegEye /></button>
-                                    <button className="btn btn-ghost btn-sm"><FaRegEdit /></button>
+                                    <Link to={`/userDetails/${user._id}`}>
+                                        <button className="btn btn-ghost btn-sm"><FaRegEye /></button>
+                                    </Link>
+                                    <Link to={`/updateUser/${user._id}`}>
+                                        <button className="btn btn-ghost btn-sm"><FaRegEdit /></button>
+                                    </Link>
                                     <button onClick={() => handleDeleteUser(user._id)} className="btn btn-ghost btn-sm"><RiDeleteBin6Line /></button>
                                 </th>
                             </tr>
